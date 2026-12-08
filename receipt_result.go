@@ -28,11 +28,13 @@ type ReceiptItems struct {
 
 // Coupon or discount applied to the receipt
 type DiscountInfoItem struct {
-	Title    string  `json:"title"`    // title of coupon or discount
-	UUID     string  `json:"uuid"`     // coupon identifier, empty for discounts
-	Earn     float64 `json:"earn"`     // amount of accrued bonuses
-	Discount float64 `json:"discount"` // amount of immediate discount
-	Withdraw float64 `json:"withdraw"` // amount of withdrawn bonuses
+	Title      string  `json:"title"`    // title of coupon or discount
+	UUID       string  `json:"uuid"`     // coupon identifier, empty for discounts
+	Earn       float64 `json:"earn"`     // amount of accrued bonuses
+	Discount   float64 `json:"discount"` // amount of immediate discount
+	Withdraw   float64 `json:"withdraw"` // amount of withdrawn bonuses
+	DiscountID int64   `json:"discountId,omitempty"`
+	Prize      int64   `json:"prize,omitempty"`
 }
 
 // Applied coupons and discounts
